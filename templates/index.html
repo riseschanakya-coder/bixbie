@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070a12">
+  <title>JARVIS AI</title>
+  <link rel="manifest" href="/static/manifest.json">
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span></span>
+        </div>
+        <div>
+          <p class="eyebrow">Personal intelligence</p>
+          <h1>JARVIS</h1>
+        </div>
+      </div>
+      <div class="status"><span class="status-dot"></span><span id="modeLabel">DEMO MODE</span></div>
+    </header>
+
+    <section class="assistant-panel" aria-label="JARVIS assistant">
+      <div class="orb-wrap">
+        <div class="orb-rings"></div>
+        <button class="orb" id="micButton" type="button" aria-label="Start voice input">
+          <div class="orb-core">
+            <span class="pulse-bar"></span>
+            <span class="pulse-bar"></span>
+            <span class="pulse-bar"></span>
+            <span class="pulse-bar"></span>
+            <span class="pulse-bar"></span>
+          </div>
+        </button>
+      </div>
+
+      <div class="conversation" id="conversation" aria-live="polite">
+        <article class="message assistant-message">
+          <div class="avatar">J</div>
+          <p id="welcomeMessage">Hello, I'm JARVIS. Connecting to your assistant...</p>
+        </article>
+        <div class="suggestions" id="suggestions" aria-label="Try a prompt">
+          <button type="button" class="suggestion">What can you do?</button>
+          <button type="button" class="suggestion">Tell me a fun fact</button>
+          <button type="button" class="suggestion">Plan my day</button>
+        </div>
+      </div>
+
+      <form class="composer" id="chatForm">
+        <label class="sr-only" for="messageInput">Message JARVIS</label>
+        <input id="messageInput" type="text" autocomplete="off"
+               placeholder="Ask JARVIS anything..." aria-label="Message JARVIS">
+        <button class="send-button" type="submit" aria-label="Send message">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"></path>
+          </svg>
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
